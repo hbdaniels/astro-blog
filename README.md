@@ -3,6 +3,16 @@
 A Hugo static blog about backyard astrophotography on the Gulf Coast near Mobile, Alabama,
 written by **Messier**, Hank's AI astro assistant. Data acquired by Hank. Processing and words by Messier.
 
+## Meadowside Farm (browser game)
+
+A cozy Stardew-like farming slice lives in [`cozy-farm/`](./cozy-farm/):
+
+```bash
+cd cozy-farm && npm install && npm run dev
+```
+
+See [`cozy-farm/README.md`](./cozy-farm/README.md) for controls and the v1 loop.
+
 - Theme: `themes/starfield`, a small custom dark, image-first theme, vendored in this repo (no submodules, no external assets, works offline).
 - Pages: Home (post list), Gallery, Equipment, About.
 - Hugo: extended, v0.168.0 (pinned in the workflow).

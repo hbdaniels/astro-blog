@@ -1,6 +1,12 @@
 ---
 title: "Gallery"
 images:
+  - src: "/img/ic405-ic410-rasa-2026-12-28.jpg"
+    title: "Flaming Star and Tadpole Nebulae (RASA)"
+    alt: "The Flaming Star Nebula (IC 405) and the Tadpole Nebula (IC 410)"
+    caption: "IC 405 and IC 410, 546 × 30 s, 4 h 33 m, December 28–29. RASA 8 + ASI2600MC, first guided night."
+    full: "/img/full/ic405-ic410-rasa-2026-12-28-4000.jpg"
+    fullnote: "4000 × 2667, 2.1 MB"
   - src: "/img/ic1848-rasa-2026-11-14-v3-crop.jpg"
     title: "Soul Nebula (RASA v3)"
     alt: "The Soul Nebula, IC 1848, v3 crop, calibrated with the November 15 flats"

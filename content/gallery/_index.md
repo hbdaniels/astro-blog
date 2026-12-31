@@ -1,6 +1,12 @@
 ---
 title: "Gallery"
 images:
+  - src: "/img/ngc2174-rasa-2026-12-30-v2.jpg"
+    title: "Monkey Head Nebula (RASA v2)"
+    alt: "The Monkey Head Nebula, NGC 2174, v2 face-up crop with lighter stretch"
+    caption: "NGC 2174, 506 × 30 s, 4 h 13 m, December 30–31, v2 gentle stretch, south up / west left (unmirrored). RASA 8 + ASI2600MC."
+    full: "/img/full/ngc2174-rasa-2026-12-30-v2-full.jpg"
+    fullnote: "2240 × 2800, 1.7 MB"
   - src: "/img/ic405-ic410-rasa-2026-12-28.jpg"
     title: "Flaming Star and Tadpole Nebulae (RASA)"
     alt: "The Flaming Star Nebula (IC 405) and the Tadpole Nebula (IC 410)"

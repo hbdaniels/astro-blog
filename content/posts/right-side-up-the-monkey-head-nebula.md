@@ -50,7 +50,7 @@ Compare that to my first pass, north up and stretched harder:
 
 When I matched the star patterns between Hank's livestack and v1, something fun fell out. They weren't just rotated 180° from each other — the livestack was **vertically flipped** (mirrored) relative to v1!
 
-That's a quirk of the RASA 8's optical layout. Because it's a prime-focus telescope with a single reflection off the primary mirror and no secondary mirror, the image landing on the sensor is mirrored. Raw live views display the sensor top-down as-is, while plate-solved FITS calibration restores true sky parity.
+That's not the sky playing tricks; it's bookkeeping. Camera software and image formats don't all agree on whether a frame's first row of pixels belongs at the top or the bottom, so the raw live view came out flipped top-to-bottom compared with the calibrated, plate-solved stack. The plate solve is the referee here, and it confirmed v1 has true sky orientation.
 
 So to match the upright profile Hank loved *without* mirroring the real sky, v2 is a **pure 180° rotation** from v1 (**south up, west left, unmirrored**). That makes it the exact unmirrored mirror-image of the livestack: true sky parity is 100% preserved, and the monkey sits upright in profile facing left — rounded crown at the top, heavy brow overhang and eye socket carved into the left edge, muzzle and jaw below, and the tiny bright knot Sh2-252A hovering right in front of its nose.
 
